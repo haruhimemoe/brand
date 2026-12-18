@@ -119,6 +119,16 @@ export const PRODUCTS = {
     dos: DOS,
     donts: DONTS,
   },
+  train: {
+    name: "train",
+    mark: "tn",
+    hue: 235,
+    tagline: "what your osu! scores say about your skills",
+    url: "https://train.haruhime.moe",
+    writing: "train, all lowercase. train.haruhime.moe when you mean the site.",
+    dos: DOS,
+    donts: DONTS,
+  },
 } as const satisfies Record<string, Product>;
 
 export type ProductKey = keyof typeof PRODUCTS;

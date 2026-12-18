@@ -72,6 +72,10 @@ describe("PRODUCTS", () => {
     expect(PRODUCTS.tourney.hue).toBe(110);
   });
 
+  it("has train at hue 235", () => {
+    expect(PRODUCTS.train.hue).toBe(235);
+  });
+
   it("recognizes product keys only", () => {
     expect(isProductKey("pools")).toBe(true);
     expect(isProductKey("haruhime")).toBe(true);

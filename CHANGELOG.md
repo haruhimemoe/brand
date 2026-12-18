@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-18
+
+### Added
+
+- `train` product (hue 235), mark `tn`, at train.haruhime.moe.
+
 ### Changed
 
 - CI runs CodeQL and a gitleaks scan of the full git history, and Dependabot covers dependencies and pinned actions. Dependencies are on their latest versions.
@@ -98,7 +104,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `wordmarkSvg`, `iconSvg` and `ogSvg`, outlined in Nunito so they need no fonts, and `svgToPng`, which loads the native renderer only when called.
 - The `haruhime-brand` CLI: writes an app's wordmarks, icons, link preview and palette into `public/` and the Next.js app directory, lists products, and writes a preview page. It refuses to write outside `--root` or next to existing icon or preview code unless `--force`.
 
-[unreleased]: https://github.com/haruhimemoe/brand/compare/v0.10.0...HEAD
+[unreleased]: https://github.com/haruhimemoe/brand/compare/v0.11.0...HEAD
+[0.11.0]: https://github.com/haruhimemoe/brand/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/haruhimemoe/brand/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/haruhimemoe/brand/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/haruhimemoe/brand/compare/v0.7.0...v0.8.0
